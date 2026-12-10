@@ -21,14 +21,11 @@
     ],
 
     "SEASONAL_VARSETS": {
-        "main obs": ["FATES_GPP","QRUNOFF","FATES_BURNFRAC"],
-        "drivers": ["FSDS","TSA"],
-        "c_state": ["FATES_LAI","FATES_AREA_PLANTS","FATES_SEED_BANK","FATES_VEGC"],
-        "LH components": ["QSOIL","QVEGT","QVEGE","FSDS"],
-        "pft_state": ["FATES_LAI_PF","FATES_CROWNAREA_PF","FATES_VEGC_PF"],
-        "energy": ["FSDS","FSR","FSA","TSA","FATES_LAI"],
+        "LH components": ["QSOIL","QVEGT","QVEGE"],
+        "pft_state": ["FATES_LAI_PF","FATES_CROWNAREA_PF"],
+        "energy": ["FSDS","FSR","FSA","TSA"],
         "water": ["QRUNOFF"],
-        "cfluxes": ["FATES_GPP","FATES_NPP","FATES_AUTORESP","HR"],
+        "cfluxes": ["FATES_GPP","FATES_NPP","FATES_AUTORESP","HR", "FATES_LAI"],
         "fire": ["FATES_BURNFRAC","FATES_FIRE_CLOSS"]
     },
 
@@ -38,7 +35,8 @@
         "TOTSOMC_1m": ["HWSD_M","NCSCDV22"],
         "FATES_GPP": ["FLUXCOM","WECANN"],
         "TSA": ["CRU4.07-1900"],
-        "FATES_VEGC": ["XuSaatchi2021","Thurner","NBCD2000","Tropical","ESACCI"],
+        "FATES_VEGC": ["XuSaatchi2021"],
+	"FATES_VEGC_ABOVEGROUND":["ESACCI"],
         "FATES_BURNFRAC": ["GFED4.1S","GFED5"],
         "FSDS": ["CERESed4.2","GEWEX.SRB"]
     },
