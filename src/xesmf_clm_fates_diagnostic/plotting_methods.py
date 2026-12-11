@@ -21,7 +21,7 @@ def make_3D_plot(
     labels = [f"{extra_dim}={i}" for i in range(n)]
     ncols = math.ceil(math.sqrt(n))
     nrows = math.ceil(n / ncols)
-    fig, axs = plt.subplots(nrows, ncols, figsize=(4*ncols, 3*nrows), constrained_layout=True)
+    fig, axs = plt.subplots(nrows, ncols, squeeze=False,figsize=(4*ncols, 3*nrows), constrained_layout=True)
     axs = axs.flatten()
     ims = []
     if figtitle is not None:
